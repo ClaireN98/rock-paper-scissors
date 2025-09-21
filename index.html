@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="index.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="bg-white p-8 rounded shadow-md text-center space-y-6 w-full max-w-md">
+    <h1 class="text-2xl font-bold">Rock Paper Scissors</h1>
+
+    <div class="space-x-4">
+      <button data-play-button data-action="rock" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Rock</button>
+      <button data-play-button data-action="paper" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Paper</button>
+      <button data-play-button data-action="scissors" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Scissors</button>
+    </div>
+
+    <div id="result" class="text-lg font-medium text-gray-700"></div>
+    <div id="score" class="text-sm text-gray-500"></div>
+    <button data-history-button class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600">Show Game History</button>
+    <div id="history" class="text-sm text-gray-500"></div>
+  </div>
+</body>
+</html>
